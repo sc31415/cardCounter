@@ -1,16 +1,11 @@
-# React + Vite
+# Simple react card counter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple app to keep track of cards in Play Your Cards Right.
 
-Currently, two official plugins are available:
+The host pulls a card at random from a shuffled pack of 52 playing cards plus jokers.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The player must guess if the next card will be higher or lower. If they are correct, they proceed to the next card. If they are incorrect, the game ends. If the next card is the same value as the current card, that counts as a correct guess.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Aces are high or low, so automatically pass the next card.
+2 is the lowest so it is always correct to choose higher.
+Jokers automatically end the game.
